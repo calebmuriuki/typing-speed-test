@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="test-type.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+  <!-- HEADER -->
+  <header class="top-header">
+    <div class="header-left">
+      <img src="./assets/images/logo.png" alt="Logo" class="logo">
+      <div class="title-group">
+        <h1>Typing Speed Test</h1>
+        <span class="subtitle">Type as fast as you can in 60 seconds</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <img src="./assets/images/icon-personal-best.svg" alt="Trophy">
+      <span>Personal best: <strong>92 WPM</strong></span>
+    </div>
+  </header>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="stat">WPM: <strong>40</strong></div>
+    <div class="stat">Accuracy: <strong>94%</strong></div>
+    <div class="stat">Time: <strong>0:46</strong></div>
+    <br>
+    <div class="control-group">
+      <span>Difficulty:</span>
+      <button>Easy</button>
+      <button>Medium</button>
+      <button class="active">Hard</button>
+    </div>
+    <br>
+
+    <div class="control-group">
+      <span>Mode:</span>
+      <button class="active">Timed (60s)</button>
+      <button>Passage</button>
+    </div>
+  </section>
+
+  <!-- TYPING AREA -->
+  <main class="typing-area">
+    <div class="instruction">
+      Start typing test
+      <div class="call_to_action">
+        <a href="/index.html" class="link" >Start</a>
+      </div>
+      <br>
+      Or click the text and start typing here 
+      <div class="">
+        <canvas id="game"></canvas>
+        <form id="submit">
+          <input type="name" value="text" placeholder="type here" name="text" id="text" required />
+          <!-- <input value="text" id="type" required name="typed" id="typed"/> -->
+          <button class="primary-btn" type="submit" onclick="clear()">Submit</button>
+        </form>
+        <div class="action-area">
+    <button class="primary-btn">Reset</button>
+  </div>
+      </div>
+    </div>
+
+    <!-- ACTION -->
+  <div class="action-area">
+    <button class="primary-btn">Go Again</button>
+  </div>
+
+    <!-- After completion -->
+    <!--
+    <h2>Test Complete!</h2>
+    <p>Solid run. Keep pushing to beat your high score.</p>
+    -->
+  </main>
+
+  
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>Coded by</span>
+    <a href="https://github.com/">Caleb</a>
+  </footer>
+
+</div>
+<script src="index.js"></script>
+</body>
+</html>
